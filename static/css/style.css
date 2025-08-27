@@ -1,0 +1,36 @@
+/* タイマーの基本スタイル */
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+.timer {
+    font-size: 48px;
+    margin: 20px 0;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button.start {
+    background-color: #4CAF50;
+    color: white;
+}
+
+button.stop {
+    background-color: #f44336;
+    color: white;
+}
+
+button.reset {
+    background-color: #008CBA;
+    color: white;
+}

@@ -1,0 +1,5 @@
+# Flask Webアプリケーションの依存関係
+
+Flask==2.1.3
+Flask-SocketIO==5.3.4
+apscheduler==3.10.1
